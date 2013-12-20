@@ -6,6 +6,13 @@ AirPlay Protocol Client for Apple TV
 
 ## API
 
+### constructor( [options, callback] )
+
+构造函数
+
++ `option`: `Object`, 参考`net.createConnection`的`options`
++ `callback`: `Function`, `AppleTV`设备连接成功时调用
+
 
 ### ping()
 
