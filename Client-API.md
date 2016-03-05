@@ -63,21 +63,21 @@ AirPlay Protocol Client for Apple TV
 
 ### serverInfo( [callback] )
 
-获取`ApppleTV`的Server信息
+获取`AppleTV`的Server信息
 
 + `callback`: `Function`, 回调函数, 参考`request`的`callback`
 
 
 ### playbackInfo( [callback] )
 
-获取`ApppleTV`的当前播放状态
+获取`AppleTV`的当前播放状态
 
 + `callback`: `Function`, 回调函数, 参考`request`的`callback`
 
 
 ### play( src[, position, callback] )
 
-通知`ApppleTV`播放视频
+通知`AppleTV`播放视频
 
 + `src`: `string`, HLS直播流地址(即 `hls.getURI()` 的返回值)
 + `position`: `number`, 播放的开始时间点
@@ -86,7 +86,7 @@ AirPlay Protocol Client for Apple TV
 
 ### stop( [callback] )
 
-通知`ApppleTV`结束播放
+通知`AppleTV`结束播放
 
 + `callback`: `Function`, 回调函数, 参考`request`的`callback`
 
